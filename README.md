@@ -2,7 +2,7 @@
 
 Ιστοσελίδα της KTS Electric, ηλεκτρολόγος στη Θεσσαλονίκη και τις γύρω περιοχές.
 
-Live: https://kts.kts-electric.workers.dev/
+Live: https://ktselectric.github.io/kts-electric/
 
 ## Αρχεία
 

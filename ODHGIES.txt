@@ -26,4 +26,4 @@ KTS Electric – πώς αλλάζεις φωτογραφίες και κείμ�
 3. Σβήσε τις προσωρινές γραμμές που δεν χρειάζεσαι.
 
 ΑΝΕΒΑΣΜΑ
-Cloudflare → kts → New deployment → σύρε ΟΛΟ τον φάκελο (μαζί με images) → Deploy.
+Το site τρέχει από το GitHub Pages: ό,τι αλλάζει στο repo (branch main) βγαίνει online μόνο του σε 1-2 λεπτά.
