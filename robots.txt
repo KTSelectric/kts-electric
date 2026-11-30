@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kts.kts-electric.workers.dev/sitemap.xml

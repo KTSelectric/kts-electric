@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KTS Electric</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="KTS Electric, ηλεκτρολόγος στη Θεσσαλονίκη και τις γύρω περιοχές. Ηλεκτρολογικές εγκαταστάσεις, ανακαινίσεις κατοικιών, πίνακες, βλάβες, φωτισμός, smart home και CCTV.">
+<link rel="canonical" href="https://kts.kts-electric.workers.dev/">
+<meta name="theme-color" content="#202522">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="el_GR">
+<meta property="og:site_name" content="KTS Electric">
+<meta property="og:title" content="KTS Electric | Ηλεκτρολόγος Θεσσαλονίκη">
+<meta property="og:description" content="Ηλεκτρολογικές εγκαταστάσεις, ανακαινίσεις και αυτοματισμοί με έμφαση στην ασφάλεια, τη λεπτομέρεια και την ποιότητα.">
+<meta property="og:url" content="https://kts.kts-electric.workers.dev/">
+<meta property="og:image" content="https://kts.kts-electric.workers.dev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23202522'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='700' font-size='24' fill='%2399ABA6' text-anchor='middle'%3EKTS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Electrician","name":"KTS Electric","url":"https://kts.kts-electric.workers.dev/","image":"https://kts.kts-electric.workers.dev/og.jpg","telephone":"+306942828389","email":"ktselectrickts@gmail.com","areaServed":{"@type":"City","name":"Θεσσαλονίκη"},"address":{"@type":"PostalAddress","addressLocality":"Θεσσαλονίκη","addressCountry":"GR"},"sameAs":["https://www.instagram.com/kts_electric/"]}
+</script>
+<style>
+/* VOICE: personal, calm, exact; one electrician talking to a homeowner.
+   IDEA: a finished installation: clean faceplates, labelled circuits, nothing loose.
+   PICTURE: a large photo of real work up top; photos lead every section.
+   COLOUR and TYPE: sage #99ABA6 on charcoal #202522 and stone #F2F3F0 (from the brief); Montserrat titles, Inter text.
+   LAYOUT: dark and light bands alternate, content up to 1200px, one column on phones. */
+:root{
+  --ink:#202522;--ink-2:#2a302c;--sage:#99ABA6;--sage-dk:#566a64;--paper:#F2F3F0;--white:#ffffff;
+  --text:#202522;--muted:#5d6561;--line:#dcdfda;--on-dark:#F2F3F0;--on-dark-mut:#aeb8b4;--line-dark:rgba(242,243,240,.13);
+  --head:"Montserrat","Inter","Segoe UI",system-ui,sans-serif;--body:"Inter","Segoe UI","Noto Sans",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:600}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(clamp(16px,4vw,40px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,4vw,40px),env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(64px,9vw,112px)}
+.dark{background:var(--ink);color:var(--on-dark)}
+.white{background:var(--white)}
+.lead{font-size:1.075rem;color:var(--muted);max-width:60ch;margin:16px 0 0}
+.dark .lead{color:var(--on-dark-mut)}
+.kicker{font-size:.95rem;font-weight:600;color:var(--sage-dk);margin:0 0 12px}
+.dark .kicker{color:var(--sage)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:6px;font:600 1rem/1 var(--body);text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);background:var(--ink);color:var(--white);transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--ink-2)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--white)}
+.dark .btn,.hero .btn{background:var(--sage);border-color:var(--sage);color:var(--ink)}
+.dark .btn:hover,.hero .btn:hover{background:#b3c2be;border-color:#b3c2be}
+.dark .btn-line,.hero .btn-line{background:transparent;border-color:rgba(242,243,240,.5);color:var(--on-dark)}
+.dark .btn-line:hover,.hero .btn-line:hover{border-color:var(--on-dark);background:rgba(242,243,240,.08)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* Header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(32,37,34,.96);backdrop-filter:blur(8px);color:var(--on-dark);border-bottom:1px solid var(--line-dark)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font:700 1.45rem/1 var(--head);letter-spacing:-.01em}
+.logo i{width:1.5px;height:22px;background:var(--sage)}
+.logo span{font:600 .72rem/1 var(--head);letter-spacing:.32em;color:var(--sage)}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{text-decoration:none;font-size:.95rem;color:var(--on-dark-mut)}
+.nav a:hover{color:var(--on-dark)}
+.nav .btn{min-height:42px;padding:0 16px;font-size:.92rem;background:var(--sage);border-color:var(--sage);color:var(--ink)}
+.nav .btn:hover{background:#b3c2be;border-color:#b3c2be}
+@media(max-width:860px){.nav a:not(.btn){display:none}}
+
+/* Hero */
+.hero{position:relative;color:var(--on-dark);background:var(--ink);overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,28,26,.94) 0%,rgba(24,28,26,.78) 40%,rgba(24,28,26,.15) 78%)}
+.hero .wrap{position:relative;z-index:1;padding-block:clamp(72px,12vw,150px) clamp(48px,7vw,80px)}
+.hero h1{font-size:clamp(2.3rem,5.2vw,4rem);font-weight:700;max-width:16ch;line-height:1.06}
+.hero p.sub{font-size:clamp(1.05rem,1.5vw,1.2rem);color:#d5dcd9;max-width:46ch;margin:22px 0 32px}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin:clamp(40px,6vw,64px) 0 0;padding:20px 0 0;border-top:1px solid var(--line-dark);color:#cfd7d4;font-size:.95rem}
+.facts li{display:flex;align-items:center;gap:10px}
+.facts svg{width:18px;height:18px;color:var(--sage);flex:none}
+@media(max-width:700px){.hero::after{background:linear-gradient(0deg,rgba(24,28,26,.97) 55%,rgba(24,28,26,.75) 80%,rgba(24,28,26,.35))}.hero .wrap{padding-top:210px}.hero-img{object-position:78% 0;height:340px;bottom:auto}}
+
+/* Services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px}
+.svc{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(32,37,34,.35)}
+.svc img{width:100%;height:190px;object-fit:cover}
+.svc .tx{display:flex;flex-direction:column;gap:10px;padding:20px 20px 22px;flex:1}
+.svc p{margin:0;color:var(--muted);font-size:.97rem}
+.svc button{margin-top:auto;align-self:flex-start;padding:8px 0 0;background:none;border:0;font:600 .95rem var(--body);color:var(--sage-dk);cursor:pointer;min-height:36px}
+.svc button:hover{color:var(--ink)}
+.svc.big{grid-column:span 2}
+.svc.big img{height:190px}
+@media(max-width:1000px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr}.svc.big{grid-column:auto}}
+
+/* Steps */
+.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.steps li{padding-top:18px;border-top:1px solid var(--line-dark)}
+.steps b{display:flex;align-items:center;gap:12px;font:600 1.05rem/1.3 var(--head)}
+.steps b span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--sage);color:var(--sage);font-size:.85rem;flex:none}
+.steps p{margin:10px 0 0;color:var(--on-dark-mut);font-size:.97rem}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.steps{grid-template-columns:1fr}}
+
+/* Portfolio */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--white);font:500 .93rem var(--body);color:var(--text);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.gallery{columns:3 300px;column-gap:20px;margin-top:28px}
+.work{break-inside:avoid;margin:0 0 20px}
+.work button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:8px;overflow:hidden}
+.work img{width:100%;height:auto;transition:transform .5s}
+.work button:hover img{transform:scale(1.03)}
+.work figcaption{padding:12px 2px 0}
+.work figcaption b{display:block;font:600 1rem/1.3 var(--head)}
+.work figcaption span{display:block;font-size:.85rem;color:var(--sage-dk);font-weight:600;margin-bottom:4px}
+.work figcaption p{margin:6px 0 0;font-size:.93rem;color:var(--muted)}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:#121513;display:grid;grid-template-rows:auto 1fr auto;padding:calc(env(safe-area-inset-top,0px) + 12px) max(12px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 16px) max(12px,env(safe-area-inset-left,0px));color:var(--on-dark)}
+.lb[hidden]{display:none}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lb-count{font-size:.9rem;color:var(--on-dark-mut)}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;padding:12px 0}
+.lb-stage img{max-height:calc(100svh - 190px);max-width:calc(100% - 110px);width:auto;height:auto;object-fit:contain;border-radius:4px}
+@media(max-width:600px){.lb-stage img{max-width:100%}.lb-prev,.lb-next{top:auto;bottom:-6px;transform:none}}
+.lb-cap{text-align:center;max-width:70ch;margin:0 auto}
+.lb-cap b{font:600 1.05rem var(--head)}
+.lb-cap p{margin:4px 0 0;color:var(--on-dark-mut);font-size:.95rem}
+.ibtn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line-dark);background:rgba(32,37,34,.8);color:var(--on-dark);display:grid;place-items:center;cursor:pointer}
+.ibtn:hover{border-color:var(--sage)}
+.ibtn svg{width:20px;height:20px}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%)}
+.lb-prev{left:0}.lb-next{right:0}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+.about blockquote{margin:24px 0 0;font-size:1.15rem;line-height:1.7;color:#dfe5e2;max-width:52ch}
+.ticks{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px;color:var(--on-dark-mut)}
+.ticks li{display:flex;gap:12px;align-items:flex-start}
+.ticks svg{width:20px;height:20px;color:var(--sage);flex:none;margin-top:2px}
+@media(max-width:800px){.about{grid-template-columns:1fr}.about img{max-width:420px;aspect-ratio:1/1}}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,64px);align-items:start}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+.tel-big{display:inline-block;margin-top:28px;font:700 clamp(2rem,4.4vw,2.8rem)/1 var(--head);text-decoration:none;user-select:all}
+.cbtns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px;max-width:460px}
+.info{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.info li{display:flex;gap:12px;align-items:flex-start;color:var(--muted)}
+.info svg{width:20px;height:20px;color:var(--sage-dk);flex:none;margin-top:2px}
+.info b{display:block;color:var(--text);font-weight:600}
+.info .sel{user-select:all;overflow-wrap:anywhere}
+.copy{margin-left:6px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);background:var(--white);font:500 .8rem var(--body);cursor:pointer;color:var(--muted)}
+.map{display:inline-flex;gap:8px;align-items:center;margin-top:6px;font-weight:600;color:var(--sage-dk);text-decoration:none}
+.map:hover{color:var(--ink)}
+form.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,32px)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.f{display:flex;flex-direction:column;gap:7px}
+.f.wide{grid-column:1/-1}
+.f label{font-weight:600;font-size:.93rem}
+.f label em{font-style:normal;font-weight:400;color:var(--muted)}
+.f input,.f select,.f textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid #c9cec8;border-radius:6px;background:var(--white);color:var(--text);font:16px/1.4 var(--body)}
+.f textarea{min-height:140px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--sage-dk);box-shadow:0 0 0 3px rgba(153,171,166,.35)}
+.f .err{min-height:0;margin:0;color:#a8382b;font-size:.87rem}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:110px;padding:16px;border:1.5px dashed #b7beb8;border-radius:8px;text-align:center;color:var(--muted);cursor:pointer;transition:border-color .2s,background .2s}
+.drop:hover,.drop.over{border-color:var(--sage-dk);background:#f7f8f6}
+.drop svg{width:26px;height:26px;color:var(--sage-dk)}
+.drop strong{color:var(--text)}
+.thumbs{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.thumbs figure{position:relative;margin:0;width:78px;height:78px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:3px;right:3px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(32,37,34,.85);color:#fff;cursor:pointer;font-size:15px;line-height:1}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.form-actions .btn{flex:1 1 220px}
+.note{min-height:1.5em;margin:14px 0 0;font-size:.93rem;color:var(--muted)}
+@media(max-width:560px){.fields{grid-template-columns:1fr}}
+
+/* Footer */
+.foot{background:var(--ink);color:var(--on-dark-mut);padding-block:40px calc(env(safe-area-inset-bottom,0px) + 40px);font-size:.93rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:18px}
+.foot a{text-decoration:none}.foot a:hover{color:var(--on-dark)}
+.bar{display:none}
+@media(max-width:700px){
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 10px) max(12px,env(safe-area-inset-left,0px));background:var(--ink);border-top:1px solid var(--line-dark)}
+  .bar .btn{min-height:48px}
+  .bar .btn-line{border-color:rgba(242,243,240,.45);color:var(--on-dark);background:transparent}
+  .foot{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 100px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-viber" viewBox="0 0 24 24"><path d="M12 3c-5 0-8 2.5-8 7.5 0 3 1 5 3 6.2V21l3-2.6c.6.1 1.3.1 2 .1 5 0 8-2.5 8-7.5S17 3 12 3z M9.5 8.5c.5 2.6 2.4 4.6 5 5.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10.5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 18 5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="KTS Electric, αρχική"><b>KTS</b><i></i><span>ELECTRIC</span></a>
+    <nav class="nav" aria-label="Κύριο μενού">
+      <a href="#ypiresies">Υπηρεσίες</a>
+      <a href="#erga">Έργα</a>
+      <a href="#sxetika">Σχετικά</a>
+      <a href="#epikoinonia">Επικοινωνία</a>
+      <a class="btn" data-tel href="#epikoinonia"><svg><use href="#i-phone"/></svg>694 282 8389</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <img class="hero-img" src="images/hero.jpg" alt="Ηλεκτρολογικός πίνακας και φωτισμός σε σύγχρονο εσωτερικό χώρο" fetchpriority="high">
+  <div class="wrap">
+    <h1 id="h1">Σύγχρονες ηλεκτρολογικές λύσεις για τον χώρο σας.</h1>
+    <p class="sub">Ηλεκτρολογικές εγκαταστάσεις, ανακαινίσεις και αυτοματισμοί με έμφαση στην ασφάλεια, τη λεπτομέρεια και την ποιότητα.</p>
+    <div class="row">
+      <a class="btn" href="#epikoinonia">Ζητήστε προσφορά</a>
+      <a class="btn btn-line" href="#ypiresies">Δείτε τις υπηρεσίες</a>
+    </div>
+    <ul class="facts">
+      <li><svg><use href="#i-pin"/></svg>Θεσσαλονίκη και γύρω περιοχές</li>
+      <li><svg><use href="#i-cal"/></svg>Στα ηλεκτρολογικά από το 2019</li>
+      <li><svg><use href="#i-user"/></svg>Μιλάτε απευθείας με τον τεχνικό</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="ypiresies" aria-labelledby="h-svc">
+  <div class="wrap">
+    <p class="kicker">Υπηρεσίες</p>
+    <h2 id="h-svc">Τι μπορώ να κάνω για το σπίτι σας</h2>
+    <p class="lead">Από μια βλάβη μέχρι ολόκληρη εγκατάσταση σε ανακαίνιση. Κάθε δουλειά ξεκινά με αυτοψία, μετρήσεις και ξεκάθαρη προσφορά.</p>
+    <div class="svc-grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<section class="band dark" aria-labelledby="h-how">
+  <div class="wrap">
+    <p class="kicker">Πώς δουλεύω</p>
+    <h2 id="h-how">Ξέρετε από την αρχή τι θα γίνει</h2>
+    <ol class="steps">
+      <li><b><span>1</span>Επικοινωνία</b><p>Περιγράφετε τι χρειάζεστε. Αν βοηθάει, στέλνετε και φωτογραφίες.</p></li>
+      <li><b><span>2</span>Αυτοψία</b><p>Έρχομαι στον χώρο, βλέπω την εγκατάσταση και κάνω μετρήσεις.</p></li>
+      <li><b><span>3</span>Προσφορά</b><p>Παίρνετε καθαρή τιμή και χρόνο, πριν ξεκινήσει οποιαδήποτε εργασία.</p></li>
+      <li><b><span>4</span>Εργασία και παράδοση</b><p>Έλεγχος λειτουργίας στο τέλος και καθαρός χώρος.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band white" id="erga" aria-labelledby="h-erga">
+  <div class="wrap">
+    <p class="kicker">Έργα</p>
+    <h2 id="h-erga">Δουλειά που φαίνεται</h2>
+    <p class="lead">Φωτογραφίες από εργασίες. Πατήστε μια φωτογραφία για να τη δείτε μεγάλη.</p>
+    <div class="chips" id="chips" role="group" aria-label="Κατηγορίες έργων"></div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section class="band dark" id="sxetika" aria-labelledby="h-about">
+  <div class="wrap about">
+    <img src="images/about.jpg" alt="Φωτογραφία από την KTS Electric" loading="lazy">
+    <div>
+      <p class="kicker">Σχετικά</p>
+      <h2 id="h-about">Πίσω από την KTS Electric</h2>
+      <blockquote>Η KTS Electric δημιουργήθηκε με στόχο την παροχή αξιόπιστων και σύγχρονων ηλεκτρολογικών υπηρεσιών. Κάθε εργασία αντιμετωπίζεται με υπευθυνότητα, προσοχή στη λεπτομέρεια και σεβασμό στις ανάγκες του πελάτη.</blockquote>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>Στα ηλεκτρολογικά από το 2019.</li>
+        <li><svg><use href="#i-check"/></svg>Μιλάτε απευθείας μαζί μου, από την πρώτη κλήση ως την παράδοση.</li>
+        <li><svg><use href="#i-check"/></svg>Εξυπηρέτηση στη Θεσσαλονίκη και τις γύρω περιοχές.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="epikoinonia" aria-labelledby="h-contact">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Επικοινωνία</p>
+      <h2 id="h-contact">Πείτε μου τι χρειάζεστε</h2>
+      <p class="lead">Για βλάβη πάρτε τηλέφωνο. Για προσφορά στείλτε μήνυμα με λίγα λόγια και, αν θέλετε, φωτογραφίες.</p>
+      <a class="tel-big" data-tel href="#epikoinonia">694 282 8389</a>
+      <div class="cbtns">
+        <a class="btn" data-tel href="#epikoinonia"><svg><use href="#i-phone"/></svg>Τηλέφωνο</a>
+        <a class="btn btn-line" data-wa href="#epikoinonia" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+        <a class="btn btn-line" data-mail href="#epikoinonia"><svg><use href="#i-mail"/></svg>Email</a>
+        <a class="btn btn-line" data-viber href="#epikoinonia"><svg><use href="#i-viber"/></svg>Viber</a>
+      </div>
+      <ul class="info">
+        <li><svg><use href="#i-mail"/></svg><div><b>Email</b><span class="sel">ktselectrickts@gmail.com</span><button class="copy" type="button" data-copy="ktselectrickts@gmail.com">Αντιγραφή</button></div></li>
+        <li><svg><use href="#i-pin"/></svg><div><b>Περιοχή εξυπηρέτησης</b>Θεσσαλονίκη και γύρω περιοχές<br><a class="map" id="mapLink" href="https://www.google.com/maps/search/?api=1&query=%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7" target="_blank" rel="noopener">Άνοιγμα στο Google Maps →</a></div></li>
+      </ul>
+    </div>
+
+    <form class="card" id="form" novalidate>
+      <div class="fields">
+        <div class="f"><label for="name">Ονοματεπώνυμο</label><input id="name" name="name" autocomplete="name"><p class="err" data-err="name"></p></div>
+        <div class="f"><label for="phone">Τηλέφωνο</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"><p class="err" data-err="phone"></p></div>
+        <div class="f"><label for="email">Email <em>(προαιρετικό)</em></label><input id="email" name="email" type="email" autocomplete="email"><p class="err" data-err="email"></p></div>
+        <div class="f"><label for="kind">Είδος εργασίας</label><select id="kind" name="kind"><option value="">Επιλέξτε</option></select></div>
+        <div class="f wide"><label for="msg">Περιγραφή προβλήματος ή έργου</label><textarea id="msg" name="message" placeholder="π.χ. Πέφτει το ρελέ όταν ανάβω τον φούρνο. Διαμέρισμα 80 τ.μ. στην Καλαμαριά."></textarea><p class="err" data-err="msg"></p></div>
+        <div class="f wide">
+          <span style="font-weight:600;font-size:.93rem">Φωτογραφίες <em style="font-style:normal;font-weight:400;color:var(--muted)">(προαιρετικό, έως 6)</em></span>
+          <label class="drop" for="photos" id="drop"><svg><use href="#i-photo"/></svg><strong>Προσθέστε φωτογραφίες</strong><span>Πατήστε ή σύρετε εδώ τις εικόνες</span></label>
+          <input id="photos" name="photos" type="file" accept="image/*" multiple hidden>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="company">Εταιρεία</label><input id="company" name="company" tabindex="-1" autocomplete="off"></div>
+      </div>
+      <div class="form-actions">
+        <button class="btn" type="submit"><svg><use href="#i-wa"/></svg>Αποστολή</button>
+        <button class="btn btn-line" type="button" id="sendMail"><svg><use href="#i-mail"/></svg>Αποστολή με email</button>
+      </div>
+      <p class="note" id="note" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo" href="#top" style="color:var(--on-dark)"><b>KTS</b><i></i><span>ELECTRIC</span></a>
+    <nav aria-label="Υποσέλιδο"><a href="#ypiresies">Υπηρεσίες</a><a href="#erga">Έργα</a><a href="#sxetika">Σχετικά</a><a href="#epikoinonia">Επικοινωνία</a><a href="https://www.instagram.com/kts_electric/" target="_blank" rel="noopener">Instagram</a></nav>
+    <span>© <span id="year">2026</span> KTS Electric · Θεσσαλονίκη</span>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Γρήγορη επικοινωνία">
+  <a class="btn" data-tel href="#epikoinonia"><svg><use href="#i-phone"/></svg>Κλήση</a>
+  <a class="btn btn-line" data-wa href="#epikoinonia" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Προβολή φωτογραφίας">
+  <div class="lb-top"><span class="lb-count" id="lbCount"></span><button class="ibtn" type="button" id="lbClose" aria-label="Κλείσιμο"><svg><use href="#i-x"/></svg></button></div>
+  <div class="lb-stage"><img id="lbImg" alt=""><button class="ibtn lb-prev" type="button" id="lbPrev" aria-label="Προηγούμενη"><svg><use href="#i-l"/></svg></button><button class="ibtn lb-next" type="button" id="lbNext" aria-label="Επόμενη"><svg><use href="#i-r"/></svg></button></div>
+  <div class="lb-cap"><b id="lbTitle"></b><p id="lbText"></p></div>
+</div>
+
+<script>
+{
+/* =========================================================
+   ΡΥΘΜΙΣΕΙΣ: αλλάξτε εδώ στοιχεία, υπηρεσίες και έργα
+   ========================================================= */
+const CONFIG = {
+  phone: '+306942828389',
+  whatsapp: '306942828389',
+  email: 'ktselectrickts@gmail.com',
+  // Προαιρετικό: διεύθυνση από υπηρεσία φορμών (π.χ. Formspree ή Web3Forms).
+  // Αν μείνει κενό, η φόρμα στέλνει το μήνυμα μέσω WhatsApp ή email.
+  formEndpoint: ''
+};
+
+const SERVICES = [
+  { img: 'images/yphresia-1.jpg', title: 'Ηλεκτρολογικές εγκαταστάσεις', text: 'Νέες εγκαταστάσεις σε κατοικίες: σωληνώσεις, καλωδιώσεις, πρίζες, διακόπτες και γραμμές για κουζίνα, κλιματιστικά και θερμοσίφωνα, σύμφωνα με τον κανονισμό.' },
+  { img: 'images/yphresia-2.jpg', title: 'Ανακαινίσεις κατοικιών', text: 'Ανανέωση της εγκατάστασης όταν ανακαινίζεται το σπίτι: νέα κυκλώματα, σωστή θέση για πρίζες και φωτισμό, συνεννόηση με τα υπόλοιπα συνεργεία του έργου.' },
+  { img: 'images/yphresia-3.jpg', title: 'Ηλεκτρολογικοί πίνακες', text: 'Αντικατάσταση και αναβάθμιση πινάκων, ρελέ διαρροής, σωστή κατανομή κυκλωμάτων και σήμανση σε κάθε ασφάλεια.' },
+  { img: 'images/yphresia-4.jpg', title: 'Επισκευή και αποκατάσταση βλαβών', text: 'Πέφτει η ασφάλεια ή το ρελέ, δεν δουλεύει μια πρίζα ή ένα φως: εντοπίζω τη βλάβη με μετρήσεις και την αποκαθιστώ με ασφάλεια.' },
+  { img: 'images/yphresia-5.jpg', title: 'Φωτισμός εσωτερικών και εξωτερικών χώρων', text: 'Φωτισμός LED, κρυφός φωτισμός, ροοστάτες, φως σε κήπο, μπαλκόνι και είσοδο με αισθητήρες κίνησης.' },
+  { img: 'images/yphresia-6.jpg', title: 'Smart Home και αυτοματισμοί', text: 'Φώτα, ρολά, θέρμανση και πόρτες με έλεγχο από το κινητό, με χρονοδιακόπτες και σενάρια για τη μέρα σας.' },
+  { img: 'images/yphresia-7.jpg', title: 'Συστήματα CCTV και ασφαλείας', text: 'Κάμερες και καταγραφικό με εικόνα στο κινητό, με σωστή τοποθέτηση για να καλύπτονται είσοδοι και περίμετρος.' }
+];
+
+// Έργα: προσθέστε μια γραμμή για κάθε φωτογραφία (βάλτε το αρχείο στον φάκελο images/erga/).
+// cat: μία από τις κατηγορίες της λίστας CATEGORIES.
+const CATEGORIES = ['Πίνακες', 'Εγκαταστάσεις', 'Φωτισμός', 'Smart Home', 'CCTV'];
+const ERGA = [
+  { src: 'images/erga/ergo-01.jpg', cat: 'Πίνακες', title: 'Ηλεκτρολογικός πίνακας', text: 'Θέση για φωτογραφία από δικό σας έργο: τι έγινε, πού και πότε.' },
+  { src: 'images/erga/ergo-02.jpg', cat: 'Φωτισμός', title: 'Φωτισμός σαλονιού', text: 'Θέση για φωτογραφία από δικό σας έργο.' },
+  { src: 'images/erga/ergo-03.jpg', cat: 'Εγκαταστάσεις', title: 'Νέα εγκατάσταση', text: 'Θέση για φωτογραφία από δικό σας έργο.' },
+  { src: 'images/erga/ergo-04.jpg', cat: 'Smart Home', title: 'Έξυπνο σπίτι', text: 'Θέση για φωτογραφία από δικό σας έργο.' },
+  { src: 'images/erga/ergo-05.jpg', cat: 'CCTV', title: 'Κάμερες ασφαλείας', text: 'Θέση για φωτογραφία από δικό σας έργο.' },
+  { src: 'images/erga/ergo-06.jpg', cat: 'Εγκαταστάσεις', title: 'Ανακαίνιση διαμερίσματος', text: 'Θέση για φωτογραφία από δικό σας έργο.' }
+];
+/* ========================================================= */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WA = 'https://wa.me/' + CONFIG.whatsapp;
+
+$$('[data-tel]').forEach(a => a.href = 'tel:' + CONFIG.phone);
+$$('[data-wa]').forEach(a => a.href = WA);
+$$('[data-viber]').forEach(a => a.href = 'viber://chat?number=' + encodeURIComponent(CONFIG.phone));
+$$('[data-mail]').forEach(a => a.href = 'mailto:' + CONFIG.email);
+$('#year').textContent = new Date().getFullYear();
+
+/* Υπηρεσίες */
+$('#svcGrid').innerHTML = SERVICES.map((s, i) => `
+  <article class="svc${i === 0 ? ' big' : ''}">
+    <img src="${esc(s.img)}" alt="${esc(s.title)}" loading="lazy" width="900" height="640">
+    <div class="tx"><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>
+    <button type="button" data-kind="${esc(s.title)}">Ζητήστε προσφορά →</button></div>
+  </article>`).join('');
+const kind = $('#kind');
+kind.insertAdjacentHTML('beforeend', SERVICES.map(s => `<option>${esc(s.title)}</option>`).join('') + '<option>Άλλο</option>');
+$$('[data-kind]').forEach(b => b.addEventListener('click', () => {
+  kind.value = b.dataset.kind;
+  $('#epikoinonia').scrollIntoView({ behavior: RM ? 'auto' : 'smooth' });
+  setTimeout(() => $('#name').focus({ preventScroll: true }), RM ? 0 : 700);
+}));
+
+/* Έργα και κατηγορίες */
+let filter = 'Όλα', shown = [];
+const cats = ['Όλα', ...CATEGORIES.filter(c => ERGA.some(e => e.cat === c))];
+$('#chips').innerHTML = cats.map(c => `<button class="chip" type="button" aria-pressed="${c === filter}">${esc(c)}</button>`).join('');
+function renderGallery(){
+  shown = ERGA.filter(e => filter === 'Όλα' || e.cat === filter);
+  $('#gallery').innerHTML = shown.map((e, i) => `
+    <figure class="work">
+      <button type="button" data-i="${i}" aria-label="Μεγέθυνση: ${esc(e.title)}"><img src="${esc(e.src)}" alt="${esc(e.title)}" loading="lazy"></button>
+      <figcaption><span>${esc(e.cat)}</span><b>${esc(e.title)}</b><p>${esc(e.text)}</p></figcaption>
+    </figure>`).join('');
+}
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  filter = b.textContent;
+  $$('.chip').forEach(c => c.setAttribute('aria-pressed', c === b));
+  renderGallery();
+});
+renderGallery();
+
+/* Lightbox */
+const lb = $('#lb'), lbImg = $('#lbImg');
+let cur = 0, lastFocus = null;
+function openLb(i){ cur = i; lastFocus = document.activeElement; paintLb(); lb.hidden = false; document.body.style.overflow = 'hidden'; $('#lbClose').focus(); }
+function closeLb(){ lb.hidden = true; document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+function paintLb(){
+  const e = shown[cur];
+  lbImg.src = e.src; lbImg.alt = e.title;
+  $('#lbTitle').textContent = e.title; $('#lbText').textContent = e.text;
+  $('#lbCount').textContent = `${cur + 1} / ${shown.length} · ${e.cat}`;
+  const many = shown.length > 1; $('#lbPrev').hidden = !many; $('#lbNext').hidden = !many;
+}
+const step = d => { cur = (cur + d + shown.length) % shown.length; paintLb(); };
+$('#gallery').addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) openLb(+b.dataset.i); });
+$('#lbClose').addEventListener('click', closeLb);
+$('#lbPrev').addEventListener('click', () => step(-1));
+$('#lbNext').addEventListener('click', () => step(1));
+lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-stage')) closeLb(); });
+document.addEventListener('keydown', e => {
+  if (lb.hidden) return;
+  if (e.key === 'Escape') closeLb();
+  else if (e.key === 'ArrowLeft') step(-1);
+  else if (e.key === 'ArrowRight') step(1);
+  else if (e.key === 'Tab'){ const f = $$('#lb button:not([hidden])'); const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0){ e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && i === f.length - 1){ e.preventDefault(); f[0].focus(); } }
+});
+let tx0 = null;
+lb.addEventListener('touchstart', e => { tx0 = e.touches[0].clientX; }, { passive: true });
+lb.addEventListener('touchend', e => { if (tx0 === null) return; const dx = e.changedTouches[0].clientX - tx0; if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1); tx0 = null; });
+
+/* Αντιγραφή */
+$$('[data-copy]').forEach(b => b.addEventListener('click', () => {
+  navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = 'Αντιγράφηκε'; setTimeout(() => b.textContent = 'Αντιγραφή', 1600); }).catch(() => {});
+}));
+
+/* Φωτογραφίες στη φόρμα */
+const MAX = 6, MAXMB = 10;
+let files = [];
+const input = $('#photos'), drop = $('#drop'), note = $('#note');
+function addFiles(list){
+  for (const f of list){
+    if (!f.type.startsWith('image/')) continue;
+    if (f.size > MAXMB * 1048576){ note.textContent = `Η φωτογραφία ${f.name} είναι πάνω από ${MAXMB} MB.`; continue; }
+    if (files.length >= MAX){ note.textContent = `Μέχρι ${MAX} φωτογραφίες.`; break; }
+    files.push(f);
+  }
+  paintThumbs();
+}
+function paintThumbs(){
+  const box = $('#thumbs'); box.textContent = '';
+  files.forEach((f, i) => {
+    const fig = document.createElement('figure'), img = document.createElement('img'), x = document.createElement('button');
+    img.src = URL.createObjectURL(f); img.alt = f.name; img.onload = () => URL.revokeObjectURL(img.src);
+    x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', 'Αφαίρεση ' + f.name);
+    x.addEventListener('click', () => { files.splice(i, 1); paintThumbs(); });
+    fig.append(img, x); box.append(fig);
+  });
+}
+input.addEventListener('change', () => { addFiles(input.files); input.value = ''; });
+['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', e => addFiles(e.dataTransfer.files));
+
+/* Αποστολή φόρμας με προστασία από spam */
+const loadedAt = Date.now();
+const v = id => $('#' + id).value.trim();
+function validate(){
+  const err = {
+    name: v('name') ? '' : 'Γράψτε το ονοματεπώνυμό σας.',
+    phone: v('phone').replace(/\D/g, '').length >= 10 ? '' : 'Γράψτε ένα τηλέφωνο με 10 ψηφία.',
+    email: !v('email') || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email')) ? '' : 'Το email δεν φαίνεται σωστό.',
+    msg: v('msg') ? '' : 'Περιγράψτε σύντομα τι χρειάζεστε.'
+  };
+  for (const k in err) $(`[data-err="${k}"]`).textContent = err[k];
+  const first = Object.keys(err).find(k => err[k]); if (first) $('#' + first).focus();
+  return !first;
+}
+const isSpam = () => v('company') !== '' || Date.now() - loadedAt < 3000;
+function body(){
+  const l = [`Ονοματεπώνυμο: ${v('name')}`, `Τηλέφωνο: ${v('phone')}`];
+  if (v('email')) l.push(`Email: ${v('email')}`);
+  if (v('kind')) l.push(`Εργασία: ${v('kind')}`);
+  l.push('', v('msg'));
+  if (files.length) l.push('', `Φωτογραφίες: ${files.length}`);
+  return l.join('\n');
+}
+$('#form').addEventListener('submit', async e => {
+  e.preventDefault();
+  if (!validate()) return;
+  if (isSpam()){ note.textContent = 'Περιμένετε λίγα δευτερόλεπτα και δοκιμάστε ξανά.'; return; }
+  if (CONFIG.formEndpoint){
+    const fd = new FormData();
+    ['name', 'phone', 'email', 'kind', 'msg'].forEach(k => fd.append(k, v(k)));
+    files.forEach(f => fd.append('photos', f));
+    note.textContent = 'Αποστολή…';
+    try {
+      const r = await fetch(CONFIG.formEndpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
+      if (!r.ok) throw 0;
+      note.textContent = 'Το μήνυμα στάλθηκε. Θα επικοινωνήσω μαζί σας σύντομα.'; $('#form').reset(); files = []; paintThumbs();
+    } catch { note.textContent = 'Η αποστολή δεν έγινε. Δοκιμάστε μέσω WhatsApp ή τηλεφώνου.'; }
+    return;
+  }
+  const text = 'Γεια σας, από το site της KTS Electric:\n' + body();
+  if (files.length && navigator.canShare && navigator.canShare({ files })){
+    try { await navigator.share({ title: 'Αίτημα για KTS Electric', text, files }); note.textContent = 'Επιλέξτε WhatsApp, Viber ή email για να σταλεί το μήνυμα με τις φωτογραφίες.'; return; }
+    catch (err){ if (err && err.name === 'AbortError') return; }
+  }
+  note.textContent = files.length ? 'Ανοίγει το WhatsApp με το μήνυμα έτοιμο. Επισυνάψτε εκεί τις φωτογραφίες σας.' : 'Ανοίγει το WhatsApp με το μήνυμα έτοιμο. Πατήστε αποστολή εκεί.';
+  location.href = WA + '?text=' + encodeURIComponent(text);
+});
+$('#sendMail').addEventListener('click', () => {
+  if (!validate()) return;
+  if (isSpam()){ note.textContent = 'Περιμένετε λίγα δευτερόλεπτα και δοκιμάστε ξανά.'; return; }
+  note.textContent = files.length ? 'Ανοίγει το email σας με το μήνυμα έτοιμο. Επισυνάψτε εκεί τις φωτογραφίες.' : 'Ανοίγει το email σας με το μήνυμα έτοιμο.';
+  location.href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent('Αίτημα προσφοράς: ' + (v('kind') || 'KTS Electric')) + '&body=' + encodeURIComponent(body());
+});
+}
+</script>
+</body>
+</html>
